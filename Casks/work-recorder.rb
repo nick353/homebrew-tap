@@ -1,14 +1,13 @@
 cask "work-recorder" do
-  version "1.0.0"
-  sha256 "8f363aa373c22020cecbf6aac0958640a74b88ae747257c704fb2c9be053e22b"
+  version "1.1.0"
+  sha256 "9dda96d723a2b8bfe03c2d4eed724e0d18d75df1face7e8238f0b8c074cdc56b"
 
   url "https://github.com/nick353/work-recorder/releases/download/v#{version}/Work-Recorder-#{version}-universal.dmg"
   name "Work Recorder"
-  desc "1-click macOS edge notch for <5MB screen clips & BlackHole-free meeting audio to Cmd+V"
-  homepage "https://github.com/nick353/work-recorder"
+  desc "Zero-dependency macOS screen-edge recorder (<5MB MP4, meeting audio, Cmd+V & MCP server)"
+  homepage "https://nick353.github.io/work-recorder/"
 
   depends_on macos: ">= :ventura"
-  depends_on formula: "ffmpeg"
 
   app "Work Recorder.app"
 
