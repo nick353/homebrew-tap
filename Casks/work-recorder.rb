@@ -1,6 +1,6 @@
 cask "work-recorder" do
   version "1.2.0"
-  sha256 "fc97c177ce7f6a2361300468f894d4eacbaae56505012ae44a2b8b507401b986"
+  sha256 "0c034f0877049ad2ce2c23bfd0e9e13d3a345de89a5593f76c2ad3950c54d8fa"
 
   url "https://github.com/nick353/work-recorder/releases/download/v#{version}/Work-Recorder-#{version}-universal.dmg"
   name "Work Recorder"

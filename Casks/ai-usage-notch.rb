@@ -1,6 +1,6 @@
 cask "ai-usage-notch" do
   version "1.2.0"
-  sha256 "b757261e4734187ad1785955788e4e1756968481ee9b5ed412cab14128601b11"
+  sha256 "2793da638704f817b5c334deab726865a0770f2cdc41bb2098303597d6fbbd55"
 
   url "https://github.com/nick353/ai-usage-notch/releases/download/v#{version}/AI-Usage-Notch-#{version}-universal.dmg"
   name "AI Usage Notch"
