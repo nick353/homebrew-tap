@@ -1,6 +1,6 @@
 cask "work-recorder" do
-  version "1.2.0"
-  sha256 "0c034f0877049ad2ce2c23bfd0e9e13d3a345de89a5593f76c2ad3950c54d8fa"
+  version "1.2.1"
+  sha256 "7b599b9e7cbce98730a1b00bd02cb80bcad4233f0a836e0ff507521dd7ce2868"
 
   url "https://github.com/nick353/work-recorder/releases/download/v#{version}/Work-Recorder-#{version}-universal.dmg"
   name "Work Recorder"
@@ -10,10 +10,6 @@ cask "work-recorder" do
   depends_on macos: ">= :ventura"
 
   app "Work Recorder.app"
-
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/Work Recorder.app"], sudo: false
-  end
 
   zap trash: [
     "~/.config/work-recorder",

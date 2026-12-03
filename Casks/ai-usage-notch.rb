@@ -1,6 +1,6 @@
 cask "ai-usage-notch" do
-  version "1.2.0"
-  sha256 "2793da638704f817b5c334deab726865a0770f2cdc41bb2098303597d6fbbd55"
+  version "1.2.1"
+  sha256 "19c7658038f8b2b2229dbbdafcdf786e504a538bf08a94db12f639d294cf5c09"
 
   url "https://github.com/nick353/ai-usage-notch/releases/download/v#{version}/AI-Usage-Notch-#{version}-universal.dmg"
   name "AI Usage Notch"
@@ -10,10 +10,6 @@ cask "ai-usage-notch" do
   depends_on macos: ">= :ventura"
 
   app "AI Usage Notch.app"
-
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-cr", "#{appdir}/AI Usage Notch.app"], sudo: false
-  end
 
   zap trash: [
     "~/.cache/ai-usage-notch",
